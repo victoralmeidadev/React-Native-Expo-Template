@@ -1,15 +1,19 @@
 {
-  "version": 1,
   "skills": {
     "expo-dev-client": {
+      "commit": "d7589dd9875ad491421babcd1cc530a330cee9d4",
+      "computedHash": "e04d875eff8cbe80ff8179179eea3ed82865c9dbb9eb3172c831dcb4d94e632c",
+      "skillPath": "plugins/expo/skills/expo-dev-client/SKILL.md",
       "source": "expo/skills",
-      "sourceType": "github",
-      "computedHash": "ea568acdc9036b82b969159757456e9a4cdfae7f645ac2fad5fdf0f734f53568"
+      "sourceType": "github"
     },
-    "upgrading-expo": {
+    "expo-upgrade": {
+      "commit": "d7589dd9875ad491421babcd1cc530a330cee9d4",
+      "computedHash": "c2300ce4ef5465c8ff657bc4ab6089a2fc153093bcd521535aed0f14ac376520",
+      "skillPath": "plugins/expo/skills/expo-upgrade/SKILL.md",
       "source": "expo/skills",
-      "sourceType": "github",
-      "computedHash": "7ccc3de855963fcfd8fa25a81a0baa98e165be0ae46577b736367c104959c30a"
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
