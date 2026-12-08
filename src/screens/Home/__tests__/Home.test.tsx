@@ -13,24 +13,24 @@ jest.mock('@react-navigation/native', () => ({
 }));
 
 describe('Home Screen', () => {
-  it('should render correctly', () => {
+  it('should render correctly', async () => {
     const mockNavigation = {
       navigate: jest.fn(),
     };
 
-    const { getByText } = render(
+    const { getByText } = await render(
       <Home navigation={mockNavigation as any} route={undefined as any} />
     );
 
     expect(getByText(/Welcome to Expo Template/i)).toBeTruthy();
   });
 
-  it('should display SDK and framework info', () => {
+  it('should display SDK and framework info', async () => {
     const mockNavigation = {
       navigate: jest.fn(),
     };
 
-    const { getByText } = render(
+    const { getByText } = await render(
       <Home navigation={mockNavigation as any} route={undefined as any} />
     );
 

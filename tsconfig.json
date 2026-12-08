@@ -21,5 +21,6 @@
       "@types/*": ["src/types/*"],
       "@constants/*": ["src/constants/*"]
     }
-  }
+  },
+  "exclude": ["node_modules", "my-app"]
 }

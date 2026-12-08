@@ -1,13 +1,9 @@
-const typescriptEslint = require('@typescript-eslint/eslint-plugin');
 const { defineConfig } = require('eslint/config');
 const universe = require('eslint-config-universe/flat/native');
 
 module.exports = defineConfig([
   ...universe,
   {
-    plugins: {
-      '@typescript-eslint': typescriptEslint,
-    },
     rules: {
       'import/order': [
         'error',
@@ -44,13 +40,6 @@ module.exports = defineConfig([
           },
         },
       ],
-      '@typescript-eslint/no-unused-vars': [
-        'warn',
-        {
-          argsIgnorePattern: '^_',
-          varsIgnorePattern: '^_',
-        },
-      ],
       'no-console': [
         'warn',
         {
@@ -62,6 +51,18 @@ module.exports = defineConfig([
       react: {
         version: '19.0',
       },
+    },
+  },
+  {
+    files: ['**/*.ts', '**/*.tsx', '**/*.d.ts'],
+    rules: {
+      '@typescript-eslint/no-unused-vars': [
+        'warn',
+        {
+          argsIgnorePattern: '^_',
+          varsIgnorePattern: '^_',
+        },
+      ],
     },
   },
 ]);
